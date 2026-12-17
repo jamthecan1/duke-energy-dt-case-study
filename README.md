@@ -1,6 +1,7 @@
 ## Case Overview: Duke Energy
 
 **Duke Energy: Earning the Right to Go Fast with AI**
+
 Author: Jamail McGlone | ITEC-617, Kogod School of Business, American University | Fall 2026 | Individual assignment
 
 Richard Donaldson, Duke Energy's SVP and CIO, has to decide how fast to move AI from careful pilots into how Duke plans, builds and runs its grid. In September 2026, AWS launched AI agents for grid planning built with Duke engineers, and the next day North Carolina regulators denied a $584 million Duke gas turbine because its data center forecasts were "insufficiently reliable." The case weighs speed, data quality, workforce adoption and regulatory trust.
