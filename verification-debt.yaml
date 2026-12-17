@@ -1,17 +1,22 @@
 # Verification Debt Tracker
-# Auto-maintained by /write-document and verification skills.
-# Do not edit manually.
-#
-# Each item tracks an unverified AI-generated claim that needs
-# a source or correction before publication.
-#
 # Statuses: unverified | verified | removed | flagged
-#
-# Example item:
-#   - claim: "Revenue grew 35% year-over-year"
-#     document: "Main Case"
-#     source_needed: "Q4 earnings report or 10-K filing"
-#     status: unverified
-#     date_added: "2026-02-23"
-last_updated: "2026-02-23"
-items: []
+last_updated: "2026-12-17"
+items:
+  - claim: "Nuclear relicensing gen AI project saved about 200,000 hours"
+    document: "Main Case"
+    source_needed: "Duke filing or release quantifying the savings"
+    status: flagged
+    note: "Stated as fact only by podcast host (S2); Donaldson hedged ('don't quote me'). Case presents it as unverified."
+    date_added: "2026-12-17"
+  - claim: "Nuclear uprates of about 250 MW (10-K) vs about 300 MW (Q2 2026 call)"
+    document: "Main Case / Additional Sources"
+    source_needed: "Reconcile 10-K figure with later call figure"
+    status: flagged
+    note: "Main Case uses the later 300 MW figure from S7; conflict disclosed in Additional Sources."
+    date_added: "2026-12-17"
+  - claim: "Donaldson became CIO at the start of 2025"
+    document: "Main Case"
+    source_needed: "Duke announcement of appointment"
+    status: flagged
+    note: "Supported by LinkedIn (T3) and Forbes 'roughly nine months' as of Oct 2025; an earlier AI draft said 'early 2024' and was corrected."
+    date_added: "2026-12-17"
