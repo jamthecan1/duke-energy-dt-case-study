@@ -2,11 +2,11 @@
 
 *Attach this signed checklist when sharing a case study built with this kit. It tells a colleague, department chair, or editor what checking was actually done and who is accountable for it — so they can weigh it themselves rather than take a tool's word for it.*
 
-**Case**: ______________________________________
-**Author(s)**: ______________________________________
-**Date of last clean `/verify-all` run**: ______________
-**That run was against a frozen package** (no edits during the check): ☐ yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
+**Case**: Duke Energy: Earning the Right to Go Fast with AI
+**Author(s)**: Jamail McGlone
+**Date of last clean verification run**: 2026-12-17 (manual trace with Perplexity Computer; see `verification-report-2026-12-17.md`)
+**That run was against a frozen package** (no edits during the check): ☒ yes
+**Corrections since that run were re-verified by someone who did not make them**: ☒ yes (corrections drafted by AI were re-checked by the author against sources) ☐ none made
 **Template version**: 4.5.0
 
 ## The pledge
@@ -65,11 +65,13 @@ the result.
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| 200,000-hour relicensing savings | Disclosed as unverified | Stated by podcast host; protagonist hedged; no Duke document repeats it |
+| Nuclear uprates 250 MW vs 300 MW | Conflict disclosed | 10-K and Q2 2026 call differ |
+| CIO start date (start of 2025) | Supported, not confirmed | Relies on LinkedIn (T3) and Forbes tenure statement; no Duke appointment release found |
 
 ## Attachments
 
-- [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
-- [ ] Source Registry (`sources/Source_Registry.md`)
+- [x] Latest verification report (`verification-report-2026-12-17.md`)
+- [x] Source Registry (`sources/Source_Registry.md`)
 
-**Signature**: ______________________________________
+**Signature**: ______________________________________ (Jamail McGlone, to sign after final review)
