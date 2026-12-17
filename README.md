@@ -1,3 +1,26 @@
+## Case Overview: Duke Energy
+
+**Duke Energy: Earning the Right to Go Fast with AI**
+Author: Jamail McGlone | ITEC-617, Kogod School of Business, American University | Fall 2026 | Individual assignment
+
+Richard Donaldson, Duke Energy's SVP and CIO, has to decide how fast to move AI from careful pilots into how Duke plans, builds and runs its grid. In September 2026, AWS launched AI agents for grid planning built with Duke engineers, and the next day North Carolina regulators denied a $584 million Duke gas turbine because its data center forecasts were "insufficiently reliable." The case weighs speed, data quality, workforce adoption and regulatory trust.
+
+| Document | File |
+|---|---|
+| Main Case | [case-study/01_Main_Case.md](case-study/01_Main_Case.md) ([PDF](exports/01_Main_Case.pdf)) |
+| Technical Supplement | [case-study/02_Technical_Supplement.md](case-study/02_Technical_Supplement.md) ([PDF](exports/02_Technical_Supplement.pdf)) |
+| Additional Sources | [case-study/03_Additional_Sources.md](case-study/03_Additional_Sources.md) ([PDF](exports/03_Additional_Sources.pdf)) |
+| Full case package | [exports/Duke_Energy_Case_Package.pdf](exports/Duke_Energy_Case_Package.pdf) |
+| Two-page report | [exports/McGlone_DT_Case_Study_Report.pdf](exports/McGlone_DT_Case_Study_Report.pdf) |
+| Verification pledge | [VERIFICATION_PLEDGE.md](VERIFICATION_PLEDGE.md) |
+| Verification report | [verification-report-2026-12-17.md](verification-report-2026-12-17.md) |
+| AI usage log | [ai-usage-log.md](ai-usage-log.md) |
+| Source registry | [sources/Source_Registry.md](sources/Source_Registry.md) |
+
+The rest of this README is the original starter kit documentation.
+
+---
+
 # Agentic AI Case Study Development Starter Kit
 
 A starter kit for creating Harvard Business School (HBS)-style MBA case studies from digital sources, guided by AI.
